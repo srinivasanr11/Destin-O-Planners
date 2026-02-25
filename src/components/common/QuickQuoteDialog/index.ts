@@ -1,0 +1,1 @@
+export { QuickQuoteDialog } from './QuickQuoteDialog';
