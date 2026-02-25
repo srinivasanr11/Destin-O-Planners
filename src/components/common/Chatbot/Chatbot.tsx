@@ -178,7 +178,12 @@ export function Chatbot() {
               </div>
               <h3 className="font-display text-lg font-semibold text-white">DestinO AI</h3>
             </div>
-            <button onClick={() => setIsOpen(false)} className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
+            <button
+              onClick={() => setIsOpen(false)}
+              aria-label="Close chat"
+              title="Close chat"
+              className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center"
+            >
               <X className="w-5 h-5 text-white/70" />
             </button>
           </div>
@@ -213,7 +218,13 @@ export function Chatbot() {
               placeholder="Where do you want to go?"
               className="flex-1 bg-white/10 border border-white/20 rounded-xl px-4 py-3 text-white focus:outline-none"
             />
-            <button onClick={handleSendMessage} disabled={isTyping} className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center">
+            <button
+              onClick={handleSendMessage}
+              disabled={isTyping}
+              aria-label="Send message"
+              title="Send message"
+              className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center"
+            >
               <Send className="w-5 h-5 text-secondary" />
             </button>
           </div>
