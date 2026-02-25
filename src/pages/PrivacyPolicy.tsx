@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { Layout } from "@/components/Layout";
+import { Layout } from "@/components/layout";
 
 const PrivacyPolicy = () => {
   return (

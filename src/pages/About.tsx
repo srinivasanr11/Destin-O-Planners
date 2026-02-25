@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { Layout } from "@/components/Layout";
+import { Layout } from "@/components/layout";
 import { Award, Users, Shield, CheckCircle, Heart } from "lucide-react";
 
 const values = [

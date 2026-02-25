@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { Layout } from "@/components/Layout";
+import { Layout } from "@/components/layout";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Plane, Heart, Building2, Calendar, Compass, Ship, Mountain, Sparkles, Baby, Home, Music } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
